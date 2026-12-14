@@ -1,7 +1,8 @@
 {
-    "version":  "2.1",
-    "url":  "https://github.com/leomessilibra45/tb-updates/releases/download/btkernel-v2.1/BTKernel-btkernel-v2.1.apk",
-    "force_update":  true,
+    "version":  "2.2",
+    "url":  "https://github.com/leomessilibra45/tb-updates/releases/download/btkernel-v2.2/BTKernel-btkernel-v2.2.apk",
+    "force_update":  false,
     "maintenance":  false,
-    "announce":  false
+    "announce":  true,
+    "announce_message":  "Please restart your phone after updating. If your current driver works fine, keep using it. If you face any issue, switch to Driver E."
 }

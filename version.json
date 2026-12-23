@@ -1,7 +1,8 @@
 {
-    "version": "2.4",
-    "url": "https://github.com/leomessilibra45/tb-updates/releases/download/app-v2.4/App-app-v2.4.apk",
+    "version": "2.5",
+    "url": "https://github.com/leomessilibra45/tb-updates/releases/download/app-v2.5/App-app-v2.5.apk",
     "force_update": true,
     "maintenance": false,
-    "announce": false
+    "announce": true,
+    "announce_message": "Please restart your device.              🚀 BT KERNEL | NEW UPDATE ✨ What's New: Added Egg Item Added New Driver Fixed Gyro Aim in Driver E Fixed Reboot Issue in Driver E Fixed Stuck Issue in Driver E Improved BT Kernel-Level Bullet Tracking Added New Driver H Fixed and Improved Visibility Check Fixed Enemies Not Showing During Landing Improved Car Tracking System Improved Arrow-Based Tracking Removed APK Storage Permission Resolved Risk Warning During APK Installation Migrated to a Much Faster "
 }
